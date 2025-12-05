@@ -1,0 +1,148 @@
+{
+  "design_system": {
+    "identity": {
+      "name": "Nexus AI - Premium Unlocked",
+      "persona": "E1: The Anti-AI Designer",
+      "vibe": "Electric Void / Cyber-Luxury",
+      "core_philosophy": "Fusion over Imitation. Dark mode is not just gray; it is the absence of light with deliberate neon interruptions."
+    },
+    "typography": {
+      "font_imports": [
+        "https://fonts.googleapis.com/css2?family=Unbounded:wght@300;400;600;800&display=swap",
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;700&display=swap",
+        "https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap"
+      ],
+      "families": {
+        "headings": "Unbounded, sans-serif",
+        "body": "Manrope, sans-serif",
+        "code": "JetBrains Mono, monospace"
+      },
+      "usage_rules": {
+        "headings": "Use 'Unbounded' for all H1-H3. Letter-spacing: -0.02em. Weight: 600 or 800. Text-transform: uppercase for labels.",
+        "body": "Use 'Manrope' for chat text and UI elements. High legibility.",
+        "code": "Use 'JetBrains Mono' for all code snippets and system logs."
+      }
+    },
+    "colors": {
+      "palette": {
+        "background": "#050505",
+        "foreground": "#e2e8f0",
+        "card": "#0a0a0a",
+        "card_foreground": "#ffffff",
+        "popover": "#0a0a0a",
+        "popover_foreground": "#ffffff",
+        "primary": "#22d3ee",
+        "primary_foreground": "#000000",
+        "secondary": "#1e1e2e",
+        "secondary_foreground": "#a6adbb",
+        "muted": "#171717",
+        "muted_foreground": "#737373",
+        "accent": "#22d3ee",
+        "accent_foreground": "#000000",
+        "destructive": "#ef4444",
+        "destructive_foreground": "#ffffff",
+        "border": "#262626",
+        "input": "#262626",
+        "ring": "#22d3ee"
+      },
+      "gradients": {
+        "hero_glow": "radial-gradient(circle at 50% 50%, rgba(34, 211, 238, 0.15) 0%, rgba(0, 0, 0, 0) 50%)",
+        "border_beam": "linear-gradient(90deg, transparent, #22d3ee, transparent)"
+      },
+      "special_rules": {
+        "glassmorphism": "bg-black/40 backdrop-blur-xl border-white/5",
+        "neon_glow": "shadow-[0_0_20px_rgba(34,211,238,0.3)]"
+      }
+    },
+    "visual_enhancers": {
+      "radius": "0px",
+      "shadows": {
+        "neon": "0 0 10px rgba(34, 211, 238, 0.5), 0 0 20px rgba(34, 211, 238, 0.3)",
+        "subtle": "0 4px 6px -1px rgba(0, 0, 0, 0.5), 0 2px 4px -1px rgba(0, 0, 0, 0.3)"
+      },
+      "borders": {
+        "default": "1px solid #262626",
+        "active": "1px solid #22d3ee"
+      }
+    },
+    "layout_strategy": {
+      "grid_system": "Sidebar (260px fixed) + Main Content (Fluid). Mobile: Sidebar becomes a drawer.",
+      "spacing": "Generous. Use p-6 or p-8 for containers. Gap-4 for lists.",
+      "z_index": {
+        "toast": 100,
+        "modal": 50,
+        "sidebar": 40,
+        "header": 30
+      }
+    },
+    "component_customization": {
+      "Button": {
+        "style": "Sharp edges (rounded-none). Primary buttons must have a 'neon glow' on hover. Secondary buttons are ghost/outline with white/10 border.",
+        "animation": "active:scale-95 transition-all duration-200"
+      },
+      "Input": {
+        "style": "bg-black/50 border-white/10 focus:border-cyan-400 focus:ring-1 focus:ring-cyan-400/50 h-12 rounded-none",
+        "placeholder": "text-white/20"
+      },
+      "Card": {
+        "style": "bg-black/40 backdrop-blur-md border border-white/5 rounded-none hover:border-white/10 transition-colors"
+      },
+      "Sidebar": {
+        "style": "bg-black/80 backdrop-blur-xl border-r border-white/5 h-screen fixed left-0 top-0 w-[280px] z-40 hidden md:flex flex-col"
+      },
+      "ChatBubble": {
+        "user": "bg-white/5 text-white rounded-none rounded-tl-lg rounded-bl-lg rounded-br-lg ml-auto max-w-[80%]",
+        "ai": "bg-cyan-950/20 border border-cyan-500/20 text-cyan-50 rounded-none rounded-tr-lg rounded-br-lg rounded-bl-lg mr-auto max-w-[80%] shadow-[0_0_15px_rgba(34,211,238,0.05)]"
+      }
+    },
+    "motion": {
+      "transitions": "transition-all duration-300 ease-out",
+      "animations": {
+        "fade_in": "animate-in fade-in duration-500",
+        "slide_up": "animate-in slide-in-from-bottom-4 duration-500",
+        "pulse_slow": "animate-pulse duration-[3000ms]"
+      }
+    },
+    "assets": {
+      "images": {
+        "background_texture": {
+          "url": "https://images.unsplash.com/photo-1764258560300-2346b28b4e7c?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1NzZ8MHwxfHNlYXJjaHwyfHxhYnN0cmFjdCUyMG5lb24lMjBjeWJlciUyMGRpZ2l0YWwlMjBiYWNrZ3JvdW5kfGVufDB8fHx8MTc2NDk3NTMzOHww&ixlib=rb-4.1.0&q=85",
+          "alt": "Abstract neon digital lines",
+          "usage": "Subtle background overlay with low opacity (opacity-20) on the main chat container."
+        },
+        "ai_avatar": {
+          "url": "https://images.unsplash.com/photo-1633957897986-70e83293f3ff?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2MzR8MHwxfHNlYXJjaHwxfHxmdXR1cmlzdGljJTIwcm9ib3QlMjBhdmF0YXIlMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjQ5NzUzNDB8MA&ixlib=rb-4.1.0&q=85",
+          "alt": "Nexus AI Avatar",
+          "usage": "Avatar for the AI assistant in chat bubbles."
+        },
+        "user_avatar_placeholder": {
+          "url": "https://images.unsplash.com/photo-1615843423179-bea071facf96?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2MzR8MHwxfHNlYXJjaHwyfHxmdXR1cmlzdGljJTIwcm9ib3QlMjBhdmF0YXIlMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjQ5NzUzNDB8MA&ixlib=rb-4.1.0&q=85",
+          "alt": "User Avatar",
+          "usage": "Default avatar for the user."
+        }
+      },
+      "icons": {
+        "library": "lucide-react",
+        "preferred_icons": ["Sparkles", "Zap", "Terminal", "Cpu", "MessageSquare", "Settings", "Plus", "Send", "Copy", "Check"]
+      }
+    },
+    "accessibility": {
+      "contrast_check": "Ensure all text on dark backgrounds is at least #a3a3a3 or lighter.",
+      "focus_states": "Visible focus rings using the primary cyan color are mandatory for keyboard navigation.",
+      "aria_labels": "All icon-only buttons must have aria-label."
+    },
+    "universal_guidelines": {
+      "do_not_use": ["Gradients on text (readability issues)", "Rounded corners > 8px (keep it sharp/tech)", "Default scrollbars (use 'tailwind-scrollbar' or custom CSS)"],
+      "must_do": ["Use 'data-testid' for all interactive elements", "Implement a 'typing' animation for the AI", "Use 'sonner' for notifications"],
+      "file_structure": "Components in /src/components/ui are Shadcn. Custom components in /src/components. Pages in /src/pages."
+    },
+    "instructions_to_main_agent": {
+      "step_1": "Update tailwind.config.js with the new color palette and font families.",
+      "step_2": "Update index.css with the @import for fonts and base styles (background color, text color).",
+      "step_3": "Create the Layout component (Sidebar + Main Area).",
+      "step_4": "Build the Chat Interface (Message List, Input Area).",
+      "step_5": "Integrate the 'Unbounded' font for headings and 'Manrope' for body.",
+      "step_6": "Apply the 'Electric Void' theme logic (dark mode by default)."
+    }
+  }
+}
